@@ -1,0 +1,3 @@
+--- RELATORIO DE IA ---
+Usuario: Samuel
+Status: Fase 2 concluida com sucesso!
