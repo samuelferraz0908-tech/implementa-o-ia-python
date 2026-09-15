@@ -1,0 +1,1080 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Boutique Gabi — Moda Feminina, Perfumaria &amp; Beleza</title>
+<meta name="description" content="Boutique Gabi — uma seleção especial de perfumes, skincare, maquiagem e moda feminina escolhida para transformar pequenos momentos em experiências únicas.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,500;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ ÍCONES (sprites reutilizáveis) ============ -->
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <symbol id="ic-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></symbol>
+    <symbol id="ic-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 5-6 8-6s6.5 2 8 6"/></symbol>
+    <symbol id="ic-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7.5-4.6-10-9.2C0.2 7.6 2 4 5.6 4 8 4 10 5.4 12 8c2-2.6 4-4 6.4-4C22 4 23.8 7.6 22 10.8 19.5 15.4 12 20 12 20z"/></symbol>
+    <symbol id="ic-bag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8V6a3 3 0 016 0v2"/></symbol>
+    <symbol id="ic-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="ic-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></symbol>
+    <symbol id="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l6 6 10-12"/></symbol>
+    <symbol id="ic-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.3 8-8 9-4.7-1-8-4.5-8-9V6l8-3z"/></symbol>
+    <symbol id="ic-truck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7h12v9H2z"/><path d="M14 11h4l4 4v1h-8z"/><circle cx="6.5" cy="18" r="1.6"/><circle cx="17.5" cy="18" r="1.6"/></symbol>
+    <symbol id="ic-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="1.5"/><path d="M8 11V7a4 4 0 018 0v4"/></symbol>
+    <symbol id="ic-headset" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13v-1a8 8 0 0116 0v1"/><rect x="2.5" y="13" width="4" height="6" rx="1.4"/><rect x="17.5" y="13" width="4" height="6" rx="1.4"/></symbol>
+    <symbol id="ic-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.6" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="ic-facebook" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M14 9h3V6h-3c-2 0-3.5 1.5-3.5 3.5V12H8v3h2.5v6h3v-6H16l.5-3h-3V9.8c0-.5.3-.8.5-.8z"/></symbol>
+    <symbol id="ic-tiktok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3v11.5a3.5 3.5 0 11-3-3.46"/><path d="M14 3c.4 2.3 2 4 4.5 4.2"/></symbol>
+    <symbol id="ic-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.4 7-12a7 7 0 10-14 0c0 5.6 7 12 7 12z"/><circle cx="12" cy="9" r="2.4"/></symbol>
+    <symbol id="ic-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="ic-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"><path d="M5 12h14"/></symbol>
+    <symbol id="bow-fallback" viewBox="0 0 64 64" fill="none">
+      <path d="M30 32C30 22 20 13 11 16 4 18 4 29 12 33 19 36 26 34 30 32Z" fill="#fff" fill-opacity=".55"/>
+      <path d="M34 32c0-10 10-19 19-16 7 2 7 13-1 17-7 3-14 1-18-1Z" fill="#fff" fill-opacity=".55"/>
+      <circle cx="32" cy="32" r="4.5" fill="#fff" fill-opacity=".8"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ============ TOP BANNER ============ -->
+<div class="top-banner">Frete grátis para todo o Brasil acima de R$299 &nbsp;·&nbsp; <strong>3x sem juros</strong> em toda a coleção</div>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header">
+  <div class="header-inner">
+    <div class="header-side left">
+      <button class="burger" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+      <nav class="nav-primary">
+        <a href="#novidades">Novidades</a>
+        <a href="#perfumes">Perfumes</a>
+        <a href="#skincare">Skincare</a>
+        <a href="#corpo-banho">Corpo &amp; Banho</a>
+        <a href="#cremes">Cremes</a>
+        <a href="#maquiagem">Maquiagem</a>
+      </nav>
+    </div>
+
+    <a href="index.html" class="brand">
+      <svg class="brand-logo" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs><linearGradient id="bowGrad" x1="4" y1="8" x2="60" y2="56"><stop offset="0" stop-color="#f2cdd8"/><stop offset="1" stop-color="#c2547a"/></linearGradient></defs>
+        <path d="M31 32C31 20 19 9 8 13 0 16 0 30 10 34 18 37 26 35 31 32Z" fill="url(#bowGrad)"/>
+        <path d="M33 32c0-12 12-23 23-19 8 3 8 17-2 21-8 3-16 1-21-2Z" fill="url(#bowGrad)"/>
+        <path d="M28 30l4 2 4-2 1 3-5 3-5-3z" fill="#963655" fill-opacity=".25"/>
+        <circle cx="32" cy="32" r="5.2" fill="#fff" stroke="#c2547a" stroke-width="1.4"/>
+        <path d="M14 6l1.3 3.2L18.5 10.5 15.3 11.8 14 15l-1.3-3.2L9.5 10.5l3.2-1.3z" fill="#e9aec1"/>
+        <path d="M53 44l1 2.4L56.4 47.4 54 48.4 53 50.8 52 48.4 49.6 47.4 52 46.4z" fill="#e9aec1"/>
+      </svg>
+      <span class="brand-word">
+        <span class="name">Boutique Gabi</span>
+        <span class="tag">Moda Feminina</span>
+      </span>
+    </a>
+
+    <div class="header-side right">
+      <nav class="nav-primary hide-mobile">
+        <a href="#moda-feminina">Moda</a>
+        <a href="#presentes">Presentes</a>
+        <a href="#" class="is-sale">Ofertas</a>
+      </nav>
+      <button class="icon-btn" aria-label="Buscar"><svg><use href="#ic-search"/></svg></button>
+      <button class="icon-btn" aria-label="Minha conta"><svg><use href="#ic-user"/></svg></button>
+      <button class="icon-btn" aria-label="Favoritos"><svg><use href="#ic-heart"/></svg><span class="count" data-fav-count>0</span></button>
+      <button class="icon-btn bag" aria-label="Sacola"><svg><use href="#ic-bag"/></svg><span class="count" data-bag-count>0</span></button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ MENU MOBILE ============ -->
+<div class="mobile-drawer">
+  <div class="scrim"></div>
+  <div class="panel">
+    <div class="drawer-top">
+      <span class="brand-word"><span class="name" style="font-size:19px">Boutique Gabi</span></span>
+      <button class="drawer-close" aria-label="Fechar menu"></button>
+    </div>
+    <nav class="drawer-nav">
+      <a href="#novidades">Início</a>
+      <a href="#novidades">Novidades</a>
+      <a href="#perfumes">Perfumes</a>
+      <a href="#skincare">Skincare</a>
+      <a href="#corpo-banho">Corpo &amp; Banho</a>
+      <a href="#cremes">Cremes</a>
+      <a href="#maquiagem">Maquiagem</a>
+      <a href="#moda-feminina">Moda Feminina</a>
+      <a href="#presentes">Presentes</a>
+      <a href="#" class="is-sale">Ofertas</a>
+    </nav>
+    <div class="drawer-icons">
+      <button class="icon-btn" aria-label="Buscar"><svg><use href="#ic-search"/></svg></button>
+      <button class="icon-btn" aria-label="Minha conta"><svg><use href="#ic-user"/></svg></button>
+      <button class="icon-btn" aria-label="Favoritos"><svg><use href="#ic-heart"/></svg></button>
+      <button class="icon-btn" aria-label="Sacola"><svg><use href="#ic-bag"/></svg></button>
+    </div>
+  </div>
+</div>
+
+<!-- ============ 2. HERO ============ -->
+<section class="hero">
+  <div class="media">
+    <img src="https://images.unsplash.com/photo-1523293182086-7651a899d37f?auto=format&fit=crop&w=1800&q=80" alt="Campanha Boutique Gabi — perfume e beleza">
+    <div class="media-fallback"><svg width="90" height="90"><use href="#bow-fallback"/></svg></div>
+  </div>
+  <div class="hero-content">
+    <span class="hero-eyebrow reveal is-visible">Boutique Gabi · Coleção Atual</span>
+    <h1 class="reveal is-visible">Beleza que revela <em>quem você é</em>.</h1>
+    <p class="reveal is-visible">Uma seleção especial de perfumes, beleza, skincare e cuidados escolhidos para transformar pequenos momentos em experiências únicas.</p>
+    <div class="hero-actions reveal is-visible">
+      <a href="#novidades" class="btn btn-primary">Explorar a Coleção</a>
+      <a href="#novidades" class="btn btn-ghost-light">Ver Novidades</a>
+    </div>
+  </div>
+  <div class="hero-scroll"><span>Role</span><span class="line"></span></div>
+</section>
+
+<!-- ============ 3. NOVIDADES ============ -->
+<section class="block bg-off" id="novidades">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="heading-block">
+        <span class="eyebrow">Recém-chegados</span>
+        <h2 class="section-title">Novidades</h2>
+        <p class="section-sub">Descubra os novos desejos da Boutique Gabi.</p>
+      </div>
+      <a href="#" class="link-arrow">Ver todas <svg><use href="#ic-arrow"/></svg></a>
+    </div>
+
+    <div class="product-grid reveal-stagger">
+
+      <article class="product-card">
+        <div class="media">
+          <button class="fav-btn" aria-label="Favoritar"><svg><use href="#ic-heart"/></svg></button>
+          <span class="badge">Novo</span>
+          <img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=700&q=80" alt="Perfume Gabi Signature Rosé" loading="lazy">
+          <div class="media-fallback"><svg width="64" height="64"><use href="#bow-fallback"/></svg></div>
+          <div class="quick-add"><button>Comprar</button></div>
+        </div>
+        <div class="product-info">
+          <span class="brand-name">Gabi Signature</span>
+          <h3 class="p-name">Eau de Parfum Rosé</h3>
+          <span class="p-cat">Perfumes · 75ml</span>
+          <div class="price-row"><span class="now">R$ 289,90</span></div>
+          <span class="installment">ou 3x de R$ 96,63 sem juros</span>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="media">
+          <button class="fav-btn" aria-label="Favoritar"><svg><use href="#ic-heart"/></svg></button>
+          <span class="badge">Novo</span>
+          <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=700&q=80" alt="Sérum facial Bloom Skin" loading="lazy">
+          <div class="media-fallback"><svg width="64" height="64"><use href="#bow-fallback"/></svg></div>
+          <div class="quick-add"><button>Comprar</button></div>
+        </div>
+        <div class="product-info">
+          <span class="brand-name">Bloom Skin</span>
+          <h3 class="p-name">Sérum Iluminador Vitamina C</h3>
+          <span class="p-cat">Skincare · 30ml</span>
+          <div class="price-row on-sale"><span class="old">R$ 179,90</span><span class="now">R$ 149,90</span></div>
+          <span class="installment">ou 3x de R$ 49,97 sem juros</span>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="media">
+          <button class="fav-btn" aria-label="Favoritar"><svg><use href="#ic-heart"/></svg></button>
+          <span class="badge">Novo</span>
+          <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=700&q=80" alt="Paleta de maquiagem Velvet Noir" loading="lazy">
+          <div class="media-fallback"><svg width="64" height="64"><use href="#bow-fallback"/></svg></div>
+          <div class="quick-add"><button>Comprar</button></div>
+        </div>
+        <div class="product-info">
+          <span class="brand-name">Velvet Noir</span>
+          <h3 class="p-name">Paleta de Sombras Blush Nude</h3>
+          <span class="p-cat">Maquiagem · Olhos</span>
+          <div class="price-row"><span class="now">R$ 159,90</span></div>
+          <span class="installment">ou 3x de R$ 53,30 sem juros</span>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="media">
+          <button class="fav-btn" aria-label="Favoritar"><svg><use href="#ic-heart"/></svg></button>
+          <span class="badge">Novo</span>
+          <img src="https://images.unsplash.com/photo-1610461888750-10bfc601b874?auto=format&fit=crop&w=700&q=80" alt="Body splash Maison Rosé" loading="lazy">
+          <div class="media-fallback"><svg width="64" height="64"><use href="#bow-fallback"/></svg></div>
+          <div class="quick-add"><button>Comprar</button></div>
+        </div>
+        <div class="product-info">
+          <span class="brand-name">Maison Rosé</span>
+          <h3 class="p-name">Body Splash Pétalas de Jasmim</h3>
+          <span class="p-cat">Corpo &amp; Banho · 250ml</span>
+          <div class="price-row"><span class="now">R$ 89,90</span></div>
+          <span class="installment">ou 3x de R$ 29,97 sem juros</span>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="media">
+          <button class="fav-btn" aria-label="Favoritar"><svg><use href="#ic-heart"/></svg></button>
+          <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=80" alt="Creme facial noturno Lumière" loading="lazy">
+          <div class="media-fallback"><svg width="64" height="64"><use href="#bow-fallback"/></svg></div>
+          <div class="quick-add"><button>Comprar</button></div>
+        </div>
+        <div class="product-info">
+          <span class="brand-name">Lumière</span>
+          <h3 class="p-name">Creme Noturno Regenerador</h3>
+          <span class="p-cat">Cremes · 50g</span>
+          <div class="price-row"><span class="now">R$ 134,90</span></div>
+          <span class="installment">ou 3x de R$ 44,97 sem juros</span>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="media">
+          <button class="fav-btn" aria-label="Favoritar"><svg><use href="#ic-heart"/></svg></button>
+          <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=700&q=80" alt="Batom líquido Rosalie" loading="lazy">
+          <div class="media-fallback"><svg width="64" height="64"><use href="#bow-fallback"/></svg></div>
+          <div class="quick-add"><button>Comprar</button></div>
+        </div>
+        <div class="product-info">
+          <span class="brand-name">Rosalie</span>
+          <h3 class="p-name">Batom Líquido Matte Blush</h3>
+          <span class="p-cat">Maquiagem · Lábios</span>
+          <div class="price-row"><span class="now">R$ 69,90</span></div>
+          <span class="installment">ou 3x de R$ 23,30 sem juros</span>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="media">
+          <button class="fav-btn" aria-label="Favoritar"><svg><use href="#ic-heart"/></svg></button>
+          <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=700&q=80" alt="Vestido midi Boutique Gabi" loading="lazy">
+          <div class="media-fallback"><svg width="64" height="64"><use href="#bow-fallback"/></svg></div>
+          <div class="quick-add"><button>Comprar</button></div>
+        </div>
+        <div class="product-info">
+          <span class="brand-name">Boutique Gabi</span>
+          <h3 class="p-name">Vestido Midi Acetinado</h3>
+          <span class="p-cat">Moda Feminina</span>
+          <div class="price-row"><span class="now">R$ 249,90</span></div>
+          <span class="installment">ou 3x de R$ 83,30 sem juros</span>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="media">
+          <button class="fav-btn" aria-label="Favoritar"><svg><use href="#ic-heart"/></svg></button>
+          <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=700&q=80" alt="Kit skincare Bloom Essence" loading="lazy">
+          <div class="media-fallback"><svg width="64" height="64"><use href="#bow-fallback"/></svg></div>
+          <div class="quick-add"><button>Comprar</button></div>
+        </div>
+        <div class="product-info">
+          <span class="brand-name">Bloom Skin</span>
+          <h3 class="p-name">Kit Ritual de Hidratação</h3>
+          <span class="p-cat">Skincare · Kit</span>
+          <div class="price-row on-sale"><span class="old">R$ 259,90</span><span class="now">R$ 219,90</span></div>
+          <span class="installment">ou 3x de R$ 73,30 sem juros</span>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4. PERFUMES ============ -->
+<section class="block bg-white" id="perfumes">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="heading-block">
+        <span class="eyebrow">Perfumaria</span>
+        <h2 class="section-title">Encontre uma <em>fragrância</em><br>para chamar de sua.</h2>
+        <p class="section-sub">Frascos raros, essências marcantes e a assinatura olfativa perfeita para cada momento.</p>
+      </div>
+    </div>
+
+    <div class="pill-row reveal">
+      <button class="pill is-active">Todos</button>
+      <button class="pill">Perfumes Femininos</button>
+      <button class="pill">Perfumes Importados</button>
+      <button class="pill">Perfumes Árabes</button>
+      <button class="pill">Body Splash</button>
+      <button class="pill">Kits para Presente</button>
+    </div>
+
+    <div class="filter-bar reveal">
+      <div class="filter-group">
+        <span class="filter-chip is-active">Mais vendidos</span>
+        <span class="filter-chip">Novidades</span>
+        <span class="filter-chip">Marca</span>
+        <span class="filter-chip">Família olfativa</span>
+        <span class="filter-chip">Preço</span>
+        <span class="filter-chip">Ocasião</span>
+      </div>
+      <span class="result-count">32 fragrâncias</span>
+    </div>
+
+    <div class="product-grid reveal-stagger">
+      <article class="product-card">
+        <div class="media">
+          <button class="fav-btn" aria-label="Favoritar"><svg><use href="#ic-heart"/></svg></button>
+          <span class="badge best">Best-Seller</span>
+          <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=700&q=80" alt="Perfume Maison Rosé Nº5" loading="lazy">
+          <div class="media-fallback"><svg width="64" height="64"><use href="#bow-fallback"/></svg></div>
+          <div class="quick-add"><button>Comprar</button></div>
+        </div>
+        <div class="product-info">
+          <span class="brand-name">Maison Rosé</span>
+          <h3 class="p-name">Eau de Parfum Nº5 Blush</h3>
+          <span class="p-cat">Feminino · 90ml</span>
+          <div class="price-row"><span class="now">R$ 349,90</span></div>
+          <span class="installment">ou 3x de R$ 116,63 sem juros</span>
+        </div>
+      </article>
+      <article class="product-card">
+        <div class="media">
+          <button class="fav-btn" aria-label="Favoritar"><svg><use href="#ic-heart"/></svg></button>
+          <img src="https://images.unsplash.com/photo-1615397349754-cfa2066a298e?auto=format&fit=crop&w=700&q=80" alt="Perfume árabe Oud Rosé" loading="lazy">
+          <div class="media-fallback"><svg width="64" height="64"><use href="#bow-fallback"/></svg></div>
+          <div class="quick-add"><button>Comprar</button></div>
+        </div>
+        <div class="product-info">
+          <span class="brand-name">Rosalie Paris</span>
+          <h3 class="p-name">Oud Rosé — Árabe Importado</h3>
+          <span class="p-cat">Unissex · 100ml</span>
+          <div class="price-row"><span class="now">R$ 429,90</span></div>
+          <span class="installment">ou 3x de R$ 143,30 sem juros</span>
+        </div>
+      </article>
+      <article class="product-card">
+        <div class="media">
+          <button class="fav-btn" aria-label="Favoritar"><svg><use href="#ic-heart"/></svg></button>
+          <img src="https://images.unsplash.com/photo-1512207736890-6ffdc44b6f8a?auto=format&fit=crop&w=700&q=80" alt="Perfume Gabi Signature Ouro" loading="lazy">
+          <div class="media-fallback"><svg width="64" height="64"><use href="#bow-fallback"/></svg></div>
+          <div class="quick-add"><button>Comprar</button></div>
+        </div>
+        <div class="product-info">
+          <span class="brand-name">Gabi Signature</span>
+          <h3 class="p-name">Eau de Parfum Dourado</h3>
+          <span class="p-cat">Feminino · 75ml</span>
+          <div class="price-row on-sale"><span class="old">R$ 319,90</span><span class="now">R$ 279,90</span></div>
+          <span class="installment">ou 3x de R$ 93,30 sem juros</span>
+        </div>
+      </article>
+      <article class="product-card">
+        <div class="media">
+          <button class="fav-btn" aria-label="Favoritar"><svg><use href="#ic-heart"/></svg></button>
+          <img src="https://images.unsplash.com/photo-1587017539504-67cfbddac569?auto=format&fit=crop&w=700&q=80" alt="Kit presente de perfumes" loading="lazy">
+          <div class="media-fallback"><svg width="64" height="64"><use href="#bow-fallback"/></svg></div>
+          <div class="quick-add"><button>Comprar</button></div>
+        </div>
+        <div class="product-info">
+          <span class="brand-name">Boutique Gabi</span>
+          <h3 class="p-name">Kit Presente Trio de Miniaturas</h3>
+          <span class="p-cat">Kits · 3x 15ml</span>
+          <div class="price-row"><span class="now">R$ 199,90</span></div>
+          <span class="installment">ou 3x de R$ 66,63 sem juros</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5. CAMPANHA / PERFUME EM DESTAQUE ============ -->
+<section class="campaign">
+  <div class="media">
+    <img src="https://images.unsplash.com/photo-1610461888750-10bfc601b874?auto=format&fit=crop&w=1400&q=80" alt="Campanha Perfume Maison Rosé Éternel">
+    <div class="media-fallback"><svg width="100" height="100"><use href="#bow-fallback"/></svg></div>
+  </div>
+  <div class="campaign-copy reveal">
+    <span class="eyebrow">Campanha Boutique Gabi</span>
+    <h2>Maison Rosé <br>Éternel.</h2>
+    <p>Uma fragrância criada para deixar sua presença mesmo depois de você partir. Notas de rosa búlgara e âmbar branco em um frasco que é, por si só, uma joia.</p>
+    <div class="campaign-notes">
+      <div><span class="label">Família</span><span class="value">Floral Amadeirada</span></div>
+      <div><span class="label">Fixação</span><span class="value">Alta duração</span></div>
+      <div><span class="label">Volume</span><span class="value">90ml</span></div>
+    </div>
+    <a href="produto.html" class="btn btn-ghost-light" style="width:max-content;margin-top:8px">Conhecer Fragrância</a>
+  </div>
+</section>
+
+<!-- ============ 6. SKINCARE ============ -->
+<section class="block bg-blush" id="skincare">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="heading-block">
+        <span class="eyebrow">Skincare</span>
+        <h2 class="section-title">O cuidado que sua <em>pele</em> merece.</h2>
+        <p class="section-sub">Fórmulas de alta performance com aparência clínica e resultados visíveis.</p>
+      </div>
+      <a href="#" class="link-arrow">Ver tudo <svg><use href="#ic-arrow"/></svg></a>
+    </div>
+
+    <div class="pill-row reveal">
+      <button class="pill is-active">Todos</button>
+      <button class="pill">Limpeza Facial</button>
+      <button class="pill">Hidratação</button>
+      <button class="pill">Séruns</button>
+      <button class="pill">Protetor Solar</button>
+      <button class="pill">Tratamentos</button>
+      <button class="pill">Máscaras</button>
+      <button class="pill">Cuidados Noturnos</button>
+    </div>
+
+    <div class="product-grid reveal-stagger">
+      <article class="product-card">
+        <div class="media">
+          <button class="fav-btn" aria-label="Favoritar"><svg><use href="#ic-heart"/></svg></button>
+          <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=700&q=80" alt="Sérum facial vitamina C" loading="lazy">
+          <div class="media-fallback"><svg width="64" height="64"><use href="#bow-fallback"/></svg></div>
+          <div class="quick-add"><button>Comprar</button></div>
+        </div>
+        <div class="product-info">
+          <span class="brand-name">Bloom Skin</span>
+          <h3 class="p-name">Sérum Vitamina C 10%</h3>
+          <span class="p-cat">Séruns · 30ml</span>
+          <div class="price-row"><span class="now">R$ 149,90</span></div>
+          <span class="installment">ou 3x de R$ 49,97 sem juros</span>
+        </div>
+      </article>
+      <article class="product-card">
+        <div class="media">
+          <button class="fav-btn" aria-label="Favoritar"><svg><use href="#ic-heart"/></svg></button>
+          <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=700&q=80" alt="Gel de limpeza facial" loading="lazy">
+          <div class="media-fallback"><svg width="64" height="64"><use href="#bow-fallback"/></svg></div>
+          <div class="quick-add"><button>Comprar</button></div>
+        </div>
+        <div class="product-info">
+          <span class="brand-name">Bloom Skin</span>
+          <h3 class="p-name">Gel de Limpeza Suave</h3>
+          <span class="p-cat">Limpeza Facial · 150ml</span>
+          <div class="price-row"><span class="now">R$ 79,90</span></div>
+          <span class="installment">ou 3x de R$ 26,63 sem juros</span>
+        </div>
+      </article>
+      <article class="product-card">
+        <div class="media">
+          <button class="fav-btn" aria-label="Favoritar"><svg><use href="#ic-heart"/></svg></button>
+          <img src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=700&q=80" alt="Protetor solar facial" loading="lazy">
+          <div class="media-fallback"><svg width="64" height="64"><use href="#bow-fallback"/></svg></div>
+          <div class="quick-add"><button>Comprar</button></div>
+        </div>
+        <div class="product-info">
+          <span class="brand-name">Lumière</span>
+          <h3 class="p-name">Protetor Solar Toque Seco FPS60</h3>
+          <span class="p-cat">Proteção Solar · 50g</span>
+          <div class="price-row"><span class="now">R$ 99,90</span></div>
+          <span class="installment">ou 3x de R$ 33,30 sem juros</span>
+        </div>
+      </article>
+      <article class="product-card">
+        <div class="media">
+          <button class="fav-btn" aria-label="Favoritar"><svg><use href="#ic-heart"/></svg></button>
+          <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=700&q=80" alt="Máscara facial noturna" loading="lazy">
+          <div class="media-fallback"><svg width="64" height="64"><use href="#bow-fallback"/></svg></div>
+          <div class="quick-add"><button>Comprar</button></div>
+        </div>
+        <div class="product-info">
+          <span class="brand-name">Bloom Skin</span>
+          <h3 class="p-name">Máscara Noturna Reparadora</h3>
+          <span class="p-cat">Cuidados Noturnos · 50g</span>
+          <div class="price-row on-sale"><span class="old">R$ 129,90</span><span class="now">R$ 109,90</span></div>
+          <span class="installment">ou 3x de R$ 36,63 sem juros</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 7. CREMES & CUIDADOS ============ -->
+<section class="block bg-white" id="cremes">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="heading-block">
+        <span class="eyebrow">Cremes &amp; Cuidados</span>
+        <h2 class="section-title">Seu momento de <em>cuidado</em> começa aqui.</h2>
+      </div>
+      <a href="#" class="link-arrow">Ver tudo <svg><use href="#ic-arrow"/></svg></a>
+    </div>
+
+    <div class="product-grid cols-3 reveal-stagger">
+      <article class="product-card">
+        <div class="media">
+          <button class="fav-btn" aria-label="Favoritar"><svg><use href="#ic-heart"/></svg></button>
+          <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=800&q=80" alt="Creme hidratante corporal" loading="lazy">
+          <div class="media-fallback"><svg width="64" height="64"><use href="#bow-fallback"/></svg></div>
+          <div class="quick-add"><button>Comprar</button></div>
+        </div>
+        <div class="product-info">
+          <span class="brand-name">Maison Rosé</span>
+          <h3 class="p-name">Hidratante Corporal Pétalas</h3>
+          <span class="p-cat">Corporal · 400ml</span>
+          <div class="price-row"><span class="now">R$ 119,90</span></div>
+          <span class="installment">ou 3x de R$ 39,97 sem juros</span>
+        </div>
+      </article>
+      <article class="product-card">
+        <div class="media">
+          <button class="fav-btn" aria-label="Favoritar"><svg><use href="#ic-heart"/></svg></button>
+          <img src="https://images.unsplash.com/photo-1596755389378-c31d21fd1273?auto=format&fit=crop&w=800&q=80" alt="Creme para mãos" loading="lazy">
+          <div class="media-fallback"><svg width="64" height="64"><use href="#bow-fallback"/></svg></div>
+          <div class="quick-add"><button>Comprar</button></div>
+        </div>
+        <div class="product-info">
+          <span class="brand-name">Bloom Skin</span>
+          <h3 class="p-name">Creme para Mãos Manteiga de Karité</h3>
+          <span class="p-cat">Mãos · 75ml</span>
+          <div class="price-row"><span class="now">R$ 49,90</span></div>
+          <span class="installment">ou 3x de R$ 16,63 sem juros</span>
+        </div>
+      </article>
+      <article class="product-card">
+        <div class="media">
+          <button class="fav-btn" aria-label="Favoritar"><svg><use href="#ic-heart"/></svg></button>
+          <img src="https://images.unsplash.com/photo-1611080626919-7cf5a9dbab5b?auto=format&fit=crop&w=800&q=80" alt="Óleo corporal seco" loading="lazy">
+          <div class="media-fallback"><svg width="64" height="64"><use href="#bow-fallback"/></svg></div>
+          <div class="quick-add"><button>Comprar</button></div>
+        </div>
+        <div class="product-info">
+          <span class="brand-name">Lumière</span>
+          <h3 class="p-name">Óleo Corporal Seco Dourado</h3>
+          <span class="p-cat">Óleos · 100ml</span>
+          <div class="price-row"><span class="now">R$ 139,90</span></div>
+          <span class="installment">ou 3x de R$ 46,63 sem juros</span>
+        </div>
+      </article>
+      <article class="product-card">
+        <div class="media">
+          <button class="fav-btn" aria-label="Favoritar"><svg><use href="#ic-heart"/></svg></button>
+          <img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=800&q=80" alt="Kit de cuidados presente" loading="lazy">
+          <div class="media-fallback"><svg width="64" height="64"><use href="#bow-fallback"/></svg></div>
+          <div class="quick-add"><button>Comprar</button></div>
+        </div>
+        <div class="product-info">
+          <span class="brand-name">Boutique Gabi</span>
+          <h3 class="p-name">Kit Cuidados Essenciais</h3>
+          <span class="p-cat">Kits · 3 peças</span>
+          <div class="price-row"><span class="now">R$ 179,90</span></div>
+          <span class="installment">ou 3x de R$ 59,97 sem juros</span>
+        </div>
+      </article>
+      <article class="product-card">
+        <div class="media">
+          <button class="fav-btn" aria-label="Favoritar"><svg><use href="#ic-heart"/></svg></button>
+          <img src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?auto=format&fit=crop&w=800&q=80" alt="Creme facial anti-idade" loading="lazy">
+          <div class="media-fallback"><svg width="64" height="64"><use href="#bow-fallback"/></svg></div>
+          <div class="quick-add"><button>Comprar</button></div>
+        </div>
+        <div class="product-info">
+          <span class="brand-name">Lumière</span>
+          <h3 class="p-name">Creme Facial Anti-Sinais</h3>
+          <span class="p-cat">Facial · 50g</span>
+          <div class="price-row"><span class="now">R$ 189,90</span></div>
+          <span class="installment">ou 3x de R$ 63,30 sem juros</span>
+        </div>
+      </article>
+      <article class="product-card">
+        <div class="media">
+          <button class="fav-btn" aria-label="Favoritar"><svg><use href="#ic-heart"/></svg></button>
+          <img src="https://images.unsplash.com/photo-1601049676869-702ea24cfd58?auto=format&fit=crop&w=800&q=80" alt="Body lotion perolado" loading="lazy">
+          <div class="media-fallback"><svg width="64" height="64"><use href="#bow-fallback"/></svg></div>
+          <div class="quick-add"><button>Comprar</button></div>
+        </div>
+        <div class="product-info">
+          <span class="brand-name">Maison Rosé</span>
+          <h3 class="p-name">Body Lotion Perolado Blush</h3>
+          <span class="p-cat">Corporal · 300ml</span>
+          <div class="price-row on-sale"><span class="old">R$ 99,90</span><span class="now">R$ 84,90</span></div>
+          <span class="installment">ou 3x de R$ 28,30 sem juros</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 8. CORPO & BANHO ============ -->
+<section class="block bg-blush" id="corpo-banho">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="heading-block">
+        <span class="eyebrow">Corpo &amp; Banho</span>
+        <h2 class="section-title">Transforme sua rotina<br>em um <em>ritual</em>.</h2>
+      </div>
+    </div>
+
+    <div class="split-promo reveal">
+      <div class="media">
+        <img src="https://images.unsplash.com/photo-1585232351009-aa87416fca90?auto=format&fit=crop&w=1000&q=80" alt="Ritual de banho Boutique Gabi">
+        <div class="media-fallback"><svg width="90" height="90"><use href="#bow-fallback"/></svg></div>
+      </div>
+      <div class="copy">
+        <span class="eyebrow">Autocuidado</span>
+        <h3 class="section-title" style="font-size:clamp(26px,3vw,36px)">Sabonetes, óleos e hidratantes para um <em>ritual completo</em>.</h3>
+        <p class="section-sub">Texturas sedosas e fragrâncias envolventes para transformar o banho em um momento só seu.</p>
+        <a href="#" class="btn btn-outline" style="width:max-content">Ver Coleção Corpo &amp; Banho</a>
+      </div>
+    </div>
+
+    <div class="product-grid cols-2 reveal-stagger" style="margin-top:clamp(40px,5vw,64px)">
+      <article class="product-card">
+        <div class="media">
+          <button class="fav-btn" aria-label="Favoritar"><svg><use href="#ic-heart"/></svg></button>
+          <img src="https://images.unsplash.com/photo-1571875257727-256c39da42af?auto=format&fit=crop&w=900&q=80" alt="Sabonete artesanal" loading="lazy">
+          <div class="media-fallback"><svg width="64" height="64"><use href="#bow-fallback"/></svg></div>
+          <div class="quick-add"><button>Comprar</button></div>
+        </div>
+        <div class="product-info">
+          <span class="brand-name">Boutique Gabi</span>
+          <h3 class="p-name">Trio de Sabonetes Florais</h3>
+          <span class="p-cat">Banho · Kit</span>
+          <div class="price-row"><span class="now">R$ 69,90</span></div>
+          <span class="installment">ou 3x de R$ 23,30 sem juros</span>
+        </div>
+      </article>
+      <article class="product-card">
+        <div class="media">
+          <button class="fav-btn" aria-label="Favoritar"><svg><use href="#ic-heart"/></svg></button>
+          <img src="https://images.unsplash.com/photo-1585386959984-a4155224a1ad?auto=format&fit=crop&w=900&q=80" alt="Kit banho relaxante" loading="lazy">
+          <div class="media-fallback"><svg width="64" height="64"><use href="#bow-fallback"/></svg></div>
+          <div class="quick-add"><button>Comprar</button></div>
+        </div>
+        <div class="product-info">
+          <span class="brand-name">Maison Rosé</span>
+          <h3 class="p-name">Kit Ritual Relaxante</h3>
+          <span class="p-cat">Corpo &amp; Banho · Kit</span>
+          <div class="price-row"><span class="now">R$ 219,90</span></div>
+          <span class="installment">ou 3x de R$ 73,30 sem juros</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 9. MAQUIAGEM ============ -->
+<section class="block bg-white" id="maquiagem">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="heading-block">
+        <span class="eyebrow">Maquiagem</span>
+        <h2 class="section-title">Cor, textura e <em>expressão</em>.</h2>
+      </div>
+      <a href="#" class="link-arrow">Ver tudo <svg><use href="#ic-arrow"/></svg></a>
+    </div>
+
+    <div class="pill-row reveal">
+      <button class="pill is-active">Todos</button>
+      <button class="pill">Lábios</button>
+      <button class="pill">Olhos</button>
+      <button class="pill">Rosto</button>
+      <button class="pill">Pele</button>
+      <button class="pill">Acessórios</button>
+    </div>
+
+    <div class="product-grid reveal-stagger">
+      <article class="product-card">
+        <div class="media">
+          <button class="fav-btn" aria-label="Favoritar"><svg><use href="#ic-heart"/></svg></button>
+          <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=700&q=80" alt="Batom matte" loading="lazy">
+          <div class="media-fallback"><svg width="64" height="64"><use href="#bow-fallback"/></svg></div>
+          <div class="quick-add"><button>Comprar</button></div>
+        </div>
+        <div class="product-info">
+          <span class="brand-name">Rosalie</span>
+          <h3 class="p-name">Batom Matte Rose Nude</h3>
+          <span class="p-cat">Lábios</span>
+          <div class="price-row"><span class="now">R$ 64,90</span></div>
+          <span class="installment">ou 3x de R$ 21,63 sem juros</span>
+        </div>
+      </article>
+      <article class="product-card">
+        <div class="media">
+          <button class="fav-btn" aria-label="Favoritar"><svg><use href="#ic-heart"/></svg></button>
+          <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=700&q=80" alt="Paleta de sombras" loading="lazy">
+          <div class="media-fallback"><svg width="64" height="64"><use href="#bow-fallback"/></svg></div>
+          <div class="quick-add"><button>Comprar</button></div>
+        </div>
+        <div class="product-info">
+          <span class="brand-name">Velvet Noir</span>
+          <h3 class="p-name">Paleta Amber Eyes</h3>
+          <span class="p-cat">Olhos</span>
+          <div class="price-row"><span class="now">R$ 149,90</span></div>
+          <span class="installment">ou 3x de R$ 49,97 sem juros</span>
+        </div>
+      </article>
+      <article class="product-card">
+        <div class="media">
+          <button class="fav-btn" aria-label="Favoritar"><svg><use href="#ic-heart"/></svg></button>
+          <img src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?auto=format&fit=crop&w=700&q=80" alt="Base facial fluida" loading="lazy">
+          <div class="media-fallback"><svg width="64" height="64"><use href="#bow-fallback"/></svg></div>
+          <div class="quick-add"><button>Comprar</button></div>
+        </div>
+        <div class="product-info">
+          <span class="brand-name">Bloom Skin</span>
+          <h3 class="p-name">Base Fluida Efeito Segunda Pele</h3>
+          <span class="p-cat">Pele</span>
+          <div class="price-row"><span class="now">R$ 129,90</span></div>
+          <span class="installment">ou 3x de R$ 43,30 sem juros</span>
+        </div>
+      </article>
+      <article class="product-card">
+        <div class="media">
+          <button class="fav-btn" aria-label="Favoritar"><svg><use href="#ic-heart"/></svg></button>
+          <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=700&q=80" alt="Kit pincéis de maquiagem" loading="lazy">
+          <div class="media-fallback"><svg width="64" height="64"><use href="#bow-fallback"/></svg></div>
+          <div class="quick-add"><button>Comprar</button></div>
+        </div>
+        <div class="product-info">
+          <span class="brand-name">Velvet Noir</span>
+          <h3 class="p-name">Kit Pincéis Profissionais</h3>
+          <span class="p-cat">Acessórios · 6 peças</span>
+          <div class="price-row on-sale"><span class="old">R$ 189,90</span><span class="now">R$ 159,90</span></div>
+          <span class="installment">ou 3x de R$ 53,30 sem juros</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 10. MODA FEMININA ============ -->
+<section class="block bg-blush" id="moda-feminina">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="heading-block">
+        <span class="eyebrow">Moda Feminina</span>
+        <h2 class="section-title">Escolhas que completam<br>o seu <em>estilo</em>.</h2>
+      </div>
+      <a href="#" class="link-arrow">Ver coleção <svg><use href="#ic-arrow"/></svg></a>
+    </div>
+
+    <div class="gift-grid reveal-stagger">
+      <div class="gift-card">
+        <div class="media"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=80" alt="Novidades moda feminina" loading="lazy"><div class="media-fallback"><svg width="60" height="60"><use href="#bow-fallback"/></svg></div></div>
+        <span class="label">Novidades</span><span class="sub">Recém-chegados</span>
+      </div>
+      <div class="gift-card">
+        <div class="media"><img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=700&q=80" alt="Looks da estação" loading="lazy"><div class="media-fallback"><svg width="60" height="60"><use href="#bow-fallback"/></svg></div></div>
+        <span class="label">Looks</span><span class="sub">Editorial da estação</span>
+      </div>
+      <div class="gift-card">
+        <div class="media"><img src="https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=700&q=80" alt="Acessórios femininos" loading="lazy"><div class="media-fallback"><svg width="60" height="60"><use href="#bow-fallback"/></svg></div></div>
+        <span class="label">Acessórios</span><span class="sub">Detalhes que assinam</span>
+      </div>
+      <div class="gift-card">
+        <div class="media"><img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=700&q=80" alt="Mais vendidos moda" loading="lazy"><div class="media-fallback"><svg width="60" height="60"><use href="#bow-fallback"/></svg></div></div>
+        <span class="label">Mais Vendidos</span><span class="sub">Favoritos da boutique</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 11. MAIS VENDIDOS ============ -->
+<section class="block bg-white" id="mais-vendidos">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="heading-block">
+        <span class="eyebrow">Curadoria Boutique</span>
+        <h2 class="section-title">Os Favoritos <em>da Boutique</em></h2>
+        <p class="section-sub">As escolhas que mais conquistaram nossas clientes.</p>
+      </div>
+    </div>
+
+    <div class="product-grid reveal-stagger">
+      <article class="product-card">
+        <div class="media">
+          <button class="fav-btn" aria-label="Favoritar"><svg><use href="#ic-heart"/></svg></button>
+          <span class="badge best">Best-Seller</span>
+          <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=700&q=80" alt="Perfume best-seller Maison Rosé" loading="lazy">
+          <div class="media-fallback"><svg width="64" height="64"><use href="#bow-fallback"/></svg></div>
+          <div class="quick-add"><button>Comprar</button></div>
+        </div>
+        <div class="product-info">
+          <span class="brand-name">Maison Rosé</span>
+          <h3 class="p-name">Eau de Parfum Nº5 Blush</h3>
+          <span class="p-cat">Perfumes</span>
+          <div class="price-row"><span class="now">R$ 349,90</span></div>
+          <div class="stars"><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg></div>
+        </div>
+      </article>
+      <article class="product-card">
+        <div class="media">
+          <button class="fav-btn" aria-label="Favoritar"><svg><use href="#ic-heart"/></svg></button>
+          <span class="badge best">Best-Seller</span>
+          <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=700&q=80" alt="Sérum best-seller Bloom Skin" loading="lazy">
+          <div class="media-fallback"><svg width="64" height="64"><use href="#bow-fallback"/></svg></div>
+          <div class="quick-add"><button>Comprar</button></div>
+        </div>
+        <div class="product-info">
+          <span class="brand-name">Bloom Skin</span>
+          <h3 class="p-name">Sérum Vitamina C 10%</h3>
+          <span class="p-cat">Skincare</span>
+          <div class="price-row"><span class="now">R$ 149,90</span></div>
+          <div class="stars"><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg></div>
+        </div>
+      </article>
+      <article class="product-card">
+        <div class="media">
+          <button class="fav-btn" aria-label="Favoritar"><svg><use href="#ic-heart"/></svg></button>
+          <span class="badge best">Best-Seller</span>
+          <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=700&q=80" alt="Batom best-seller Rosalie" loading="lazy">
+          <div class="media-fallback"><svg width="64" height="64"><use href="#bow-fallback"/></svg></div>
+          <div class="quick-add"><button>Comprar</button></div>
+        </div>
+        <div class="product-info">
+          <span class="brand-name">Rosalie</span>
+          <h3 class="p-name">Batom Matte Rose Nude</h3>
+          <span class="p-cat">Maquiagem</span>
+          <div class="price-row"><span class="now">R$ 64,90</span></div>
+          <div class="stars"><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg></div>
+        </div>
+      </article>
+      <article class="product-card">
+        <div class="media">
+          <button class="fav-btn" aria-label="Favoritar"><svg><use href="#ic-heart"/></svg></button>
+          <span class="badge best">Best-Seller</span>
+          <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=80" alt="Creme best-seller Lumière" loading="lazy">
+          <div class="media-fallback"><svg width="64" height="64"><use href="#bow-fallback"/></svg></div>
+          <div class="quick-add"><button>Comprar</button></div>
+        </div>
+        <div class="product-info">
+          <span class="brand-name">Lumière</span>
+          <h3 class="p-name">Creme Noturno Regenerador</h3>
+          <span class="p-cat">Cremes</span>
+          <div class="price-row"><span class="now">R$ 134,90</span></div>
+          <div class="stars"><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 12. PRESENTES ============ -->
+<section class="block bg-blush" id="presentes">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="heading-block">
+        <span class="eyebrow">Presentes</span>
+        <h2 class="section-title">Um gesto especial merece<br>uma escolha <em>especial</em>.</h2>
+      </div>
+    </div>
+
+    <div class="pill-row reveal">
+      <button class="pill is-active">Todos</button>
+      <button class="pill">Até R$100</button>
+      <button class="pill">Até R$200</button>
+      <button class="pill">Presentes Premium</button>
+    </div>
+
+    <div class="gift-grid reveal-stagger">
+      <div class="gift-card">
+        <div class="media"><img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=700&q=80" alt="Presentes para ela" loading="lazy"><div class="media-fallback"><svg width="60" height="60"><use href="#bow-fallback"/></svg></div></div>
+        <span class="label">Para Ela</span><span class="sub">Seleção especial</span>
+      </div>
+      <div class="gift-card">
+        <div class="media"><img src="https://images.unsplash.com/photo-1523293182086-7651a899d37f?auto=format&fit=crop&w=700&q=80" alt="Perfumes para presente" loading="lazy"><div class="media-fallback"><svg width="60" height="60"><use href="#bow-fallback"/></svg></div></div>
+        <span class="label">Perfumes</span><span class="sub">Fragrâncias inesquecíveis</span>
+      </div>
+      <div class="gift-card">
+        <div class="media"><img src="https://images.unsplash.com/photo-1587017539504-67cfbddac569?auto=format&fit=crop&w=700&q=80" alt="Kits presente" loading="lazy"><div class="media-fallback"><svg width="60" height="60"><use href="#bow-fallback"/></svg></div></div>
+        <span class="label">Kits</span><span class="sub">Combinações prontas</span>
+      </div>
+      <div class="gift-card">
+        <div class="media"><img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=700&q=80" alt="Presentes premium" loading="lazy"><div class="media-fallback"><svg width="60" height="60"><use href="#bow-fallback"/></svg></div></div>
+        <span class="label">Presentes Premium</span><span class="sub">Para momentos únicos</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 13. CONFIANÇA ============ -->
+<section class="block bg-white">
+  <div class="container">
+    <div class="trust-row reveal-stagger">
+      <div class="trust-item">
+        <span class="ic"><svg><use href="#ic-check"/></svg></span>
+        <span class="t">100% Originais</span>
+        <span class="d">Produtos com garantia de autenticidade</span>
+      </div>
+      <div class="trust-item">
+        <span class="ic"><svg><use href="#ic-shield"/></svg></span>
+        <span class="t">Compra Segura</span>
+        <span class="d">Ambiente protegido em todas as etapas</span>
+      </div>
+      <div class="trust-item">
+        <span class="ic"><svg><use href="#ic-truck"/></svg></span>
+        <span class="t">Envio Nacional</span>
+        <span class="d">Entrega para todo o Brasil</span>
+      </div>
+      <div class="trust-item">
+        <span class="ic"><svg><use href="#ic-lock"/></svg></span>
+        <span class="t">Pagamento Protegido</span>
+        <span class="d">Criptografia em todas as transações</span>
+      </div>
+      <div class="trust-item">
+        <span class="ic"><svg><use href="#ic-headset"/></svg></span>
+        <span class="t">Atendimento Exclusivo</span>
+        <span class="d">Suporte personalizado e atencioso</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 14. DEPOIMENTOS ============ -->
+<section class="block bg-blush">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="heading-block">
+        <span class="eyebrow">Depoimentos</span>
+        <h2 class="section-title">Experiências <em>Boutique Gabi</em></h2>
+      </div>
+    </div>
+
+    <div class="testi-grid reveal-stagger">
+      <div class="testi-card">
+        <div class="stars"><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg></div>
+        <p class="quote">"Produto maravilhoso, embalagem impecável e entrega perfeita. Me senti presenteada antes mesmo de abrir a caixa."</p>
+        <div class="testi-foot">
+          <span class="testi-avatar">M</span>
+          <div><div class="testi-name">Mariana Costa</div><div class="testi-prod">Eau de Parfum Nº5 Blush</div></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="stars"><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg></div>
+        <p class="quote">"O sérum transformou minha pele em poucas semanas. Atendimento atencioso do início ao fim."</p>
+        <div class="testi-foot">
+          <span class="testi-avatar">J</span>
+          <div><div class="testi-name">Juliana Alves</div><div class="testi-prod">Sérum Vitamina C 10%</div></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="stars"><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg></div>
+        <p class="quote">"Comprei um kit de presente e superou minhas expectativas. A Boutique Gabi virou minha loja favorita."</p>
+        <div class="testi-foot">
+          <span class="testi-avatar">C</span>
+          <div><div class="testi-name">Camila Duarte</div><div class="testi-prod">Kit Ritual Relaxante</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 15. INSTAGRAM ============ -->
+<section class="block bg-white">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="heading-block">
+        <span class="eyebrow">@boutiquegabi</span>
+        <h2 class="section-title">Inspire-se com a <em>Boutique Gabi</em></h2>
+      </div>
+      <a href="#" class="link-arrow">Seguir no Instagram <svg><use href="#ic-arrow"/></svg></a>
+    </div>
+  </div>
+
+  <div class="insta-grid reveal-stagger">
+    <div class="insta-cell"><div class="media"><img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=500&q=80" alt="Perfumes" loading="lazy"><div class="media-fallback"><svg width="44" height="44"><use href="#bow-fallback"/></svg></div></div><div class="overlay"><svg><use href="#ic-instagram"/></svg></div></div>
+    <div class="insta-cell"><div class="media"><img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=500&q=80" alt="Skincare" loading="lazy"><div class="media-fallback"><svg width="44" height="44"><use href="#bow-fallback"/></svg></div></div><div class="overlay"><svg><use href="#ic-instagram"/></svg></div></div>
+    <div class="insta-cell"><div class="media"><img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=500&q=80" alt="Produtos" loading="lazy"><div class="media-fallback"><svg width="44" height="44"><use href="#bow-fallback"/></svg></div></div><div class="overlay"><svg><use href="#ic-instagram"/></svg></div></div>
+    <div class="insta-cell"><div class="media"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=500&q=80" alt="Lifestyle" loading="lazy"><div class="media-fallback"><svg width="44" height="44"><use href="#bow-fallback"/></svg></div></div><div class="overlay"><svg><use href="#ic-instagram"/></svg></div></div>
+    <div class="insta-cell"><div class="media"><img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=500&q=80" alt="Moda" loading="lazy"><div class="media-fallback"><svg width="44" height="44"><use href="#bow-fallback"/></svg></div></div><div class="overlay"><svg><use href="#ic-instagram"/></svg></div></div>
+    <div class="insta-cell"><div class="media"><img src="https://images.unsplash.com/photo-1587017539504-67cfbddac569?auto=format&fit=crop&w=500&q=80" alt="Unboxing" loading="lazy"><div class="media-fallback"><svg width="44" height="44"><use href="#bow-fallback"/></svg></div></div><div class="overlay"><svg><use href="#ic-instagram"/></svg></div></div>
+  </div>
+</section>
+
+<!-- ============ 16. NEWSLETTER ============ -->
+<section class="block newsletter">
+  <div class="container">
+    <div class="inner reveal">
+      <span class="eyebrow">Newsletter</span>
+      <h2>Entre para o universo Boutique Gabi.</h2>
+      <p>Receba novidades, lançamentos e seleções especiais diretamente no seu e-mail.</p>
+      <form class="news-form">
+        <input type="email" placeholder="Seu melhor e-mail" required>
+        <button type="submit">Quero Receber <svg style="width:13px;height:13px"><use href="#ic-arrow"/></svg></button>
+      </form>
+      <p class="news-success" hidden>Obrigada por entrar para o universo Boutique Gabi ✿</p>
+      <span class="news-note">Sem spam. Cancele quando quiser.</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 17. RODAPÉ ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-brand-row">
+          <svg class="brand-logo" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M31 32C31 20 19 9 8 13 0 16 0 30 10 34 18 37 26 35 31 32Z" fill="#e9aec1"/>
+            <path d="M33 32c0-12 12-23 23-19 8 3 8 17-2 21-8 3-16 1-21-2Z" fill="#e9aec1"/>
+            <circle cx="32" cy="32" r="5.2" fill="#2a2226" stroke="#e9aec1" stroke-width="1.4"/>
+          </svg>
+          <span class="brand-word">
+            <span class="name">Boutique Gabi</span>
+            <span class="tag">Moda Feminina</span>
+          </span>
+        </div>
+        <p class="footer-desc">Perfumaria, beleza, skincare e moda feminina selecionados com delicadeza para revelar a sua melhor versão.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram"><svg><use href="#ic-instagram"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg><use href="#ic-facebook"/></svg></a>
+          <a href="#" aria-label="TikTok"><svg><use href="#ic-tiktok"/></svg></a>
+          <a href="#" aria-label="Pinterest"><svg><use href="#ic-pin"/></svg></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Boutique Gabi</h4>
+        <ul>
+          <li><a href="#">Sobre nós</a></li>
+          <li><a href="#">Nossa história</a></li>
+          <li><a href="#">Contato</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Compre</h4>
+        <ul>
+          <li><a href="#perfumes">Perfumes</a></li>
+          <li><a href="#skincare">Skincare</a></li>
+          <li><a href="#cremes">Cremes</a></li>
+          <li><a href="#maquiagem">Maquiagem</a></li>
+          <li><a href="#moda-feminina">Moda</a></li>
+          <li><a href="#novidades">Novidades</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Atendimento</h4>
+        <ul>
+          <li><a href="#">Fale conosco</a></li>
+          <li><a href="#">Trocas e devoluções</a></li>
+          <li><a href="#">Envios</a></li>
+          <li><a href="#">Perguntas frequentes</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Institucional</h4>
+        <ul>
+          <li><a href="#">Política de privacidade</a></li>
+          <li><a href="#">Termos de uso</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 Boutique Gabi. Todos os direitos reservados.</span>
+      <div class="payment-row">
+        <span>Visa</span><span>Mastercard</span><span>Pix</span><span>Boleto</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
